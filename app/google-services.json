@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "788964437587",
+    "project_id": "money-4faeb",
+    "storage_bucket": "money-4faeb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788964437587:android:00864bdb210651fdf3a0a6",
+        "android_client_info": {
+          "package_name": "com.kogen.money"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChCcOv7X-rWwSkSE_DG6W_grb-Hg4IOs4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
