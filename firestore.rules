@@ -1,0 +1,15 @@
+rules_version = '2';
+
+// Вставь это в Firebase Console → Firestore Database → Rules (файл сюда, в проект, Firebase
+// CLI не подключён, так что автодеплоя правил нет — обновлять придётся руками).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+
+      match /expenses/{expenseId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+  }
+}

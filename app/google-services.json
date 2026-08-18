@@ -12,7 +12,20 @@
           "package_name": "com.kogen.money"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "788964437587-kahnc2sm9eeo9s21aj5hqjjk2jsrna23.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kogen.money",
+            "certificate_hash": "3f09b6232baec6caa92915cde027d0d774e62e91"
+          }
+        },
+        {
+          "client_id": "788964437587-ij4nbai9332uhq1jitfel4plalm7psmv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyChCcOv7X-rWwSkSE_DG6W_grb-Hg4IOs4"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "788964437587-ij4nbai9332uhq1jitfel4plalm7psmv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

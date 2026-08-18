@@ -7,4 +7,43 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!--
+        Compose-палитра: Theme.kt. Полностью explicit (не полагаемся на дефолты
+        darkColorScheme()/lightColorScheme() и НЕ используем dynamicColor — он берёт цвета из
+        обоев телефона и на части прошивок выдаёт плохой контраст текст/фон, что и было
+        причиной "тёмный фон — чёрные буквы". Тут — стандартная базовая M3-палитра с
+        гарантированным контрастом каждой пары role/on-role.
+    -->
+    <color name="palette_purple_80">#FFD0BCFF</color>
+    <color name="palette_purple_grey_80">#FFCCC2DC</color>
+    <color name="palette_pink_80">#FFEFB8C8</color>
+    <color name="palette_purple_40">#FF6650A4</color>
+    <color name="palette_purple_grey_40">#FF625B71</color>
+    <color name="palette_pink_40">#FF7D5260</color>
+
+    <color name="on_primary_light">#FFFFFFFF</color>
+    <color name="on_secondary_light">#FFFFFFFF</color>
+    <color name="on_tertiary_light">#FFFFFFFF</color>
+    <color name="background_light">#FFFFFBFE</color>
+    <color name="on_background_light">#FF1C1B1F</color>
+    <color name="surface_light">#FFFFFBFE</color>
+    <color name="on_surface_light">#FF1C1B1F</color>
+    <color name="error_light">#FFB3261E</color>
+    <color name="on_error_light">#FFFFFFFF</color>
+
+    <color name="on_primary_dark">#FF381E72</color>
+    <color name="on_secondary_dark">#FF332D41</color>
+    <color name="on_tertiary_dark">#FF492532</color>
+    <color name="background_dark">#FF1C1B1F</color>
+    <color name="on_background_dark">#FFE6E1E5</color>
+    <color name="surface_dark">#FF1C1B1F</color>
+    <color name="on_surface_dark">#FFE6E1E5</color>
+    <color name="error_dark">#FFF2B8B5</color>
+    <color name="on_error_dark">#FF601410</color>
+
+    <!-- Статус бюджета: зелёный/жёлтый/красный, используется по всему приложению -->
+    <color name="status_good">#FF2E7D32</color>
+    <color name="status_warning">#FFF9A825</color>
+    <color name="status_over">#FFC62828</color>
 </resources>

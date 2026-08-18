@@ -1,3 +1,75 @@
 <resources>
     <string name="app_name">Money</string>
+
+    <!-- Даты: паттерны/локаль не переводим — они форматируют дату, а не показывают текст пользователю. -->
+    <string name="app_locale_tag" translatable="false">ru</string>
+    <string name="date_today_pattern" translatable="false">d MMMM, EEEE</string>
+    <string name="date_month_pattern" translatable="false">LLLL yyyy</string>
+    <string name="date_day_pattern" translatable="false">d MMMM, EEEE</string>
+
+    <!-- Вход -->
+    <string name="auth_title">Мой бюджет</string>
+    <string name="auth_subtitle">Войди через Google — так данные не потеряются при смене телефона</string>
+    <string name="auth_sign_in_button">Войти через Google</string>
+    <string name="auth_error_default">Не удалось войти</string>
+    <string name="auth_unexpected_credential">Неожиданный тип учётных данных</string>
+
+    <!-- Нижняя навигация -->
+    <string name="tab_home">Главная</string>
+    <string name="tab_statistics">Статистика</string>
+    <string name="tab_settings">Настройки</string>
+
+    <!-- Главный экран -->
+    <string name="home_add_expense_cd">Добавить трату</string>
+    <string name="home_expenses_today_title">Траты сегодня</string>
+    <string name="home_no_expenses_today">Сегодня трат ещё нет</string>
+    <string name="home_delete_expense_cd">Удалить трату</string>
+    <string name="home_today_card_title">Сегодня</string>
+    <string name="home_month_card_title">Месяц</string>
+    <string name="home_pace_title">По графику</string>
+    <string name="home_pace_expected_format">Сегодня по плану должно оставаться: %1$s</string>
+    <string name="home_pace_ahead_format">В запасе сверх графика: %1$s</string>
+    <string name="home_pace_behind_format">Отстаёшь от графика на: %1$s</string>
+    <string name="home_daily_limits_over_salary_title">Дневные суммы не сходятся с зарплатой</string>
+    <string name="home_daily_limits_over_salary_format">Если тратить по дневным лимитам весь месяц, набежит %1$s — это на %2$s больше зарплаты (%3$s). Стоит уменьшить дневные суммы в настройках.</string>
+    <string name="home_error_enter_amount">Введи сумму траты</string>
+    <string name="home_error_save_expense">Не удалось сохранить трату</string>
+    <string name="home_error_delete_expense">Не удалось удалить трату</string>
+
+    <!-- Добавление траты -->
+    <string name="add_expense_title">Новая трата</string>
+    <string name="add_expense_amount_label">Сумма</string>
+    <string name="add_expense_note_label">Заметка (необязательно)</string>
+    <string name="add_expense_confirm">Добавить</string>
+
+    <!-- Карточка бюджета (день/месяц) -->
+    <string name="budget_summary_spent_format">Потрачено %1$s из %2$s</string>
+    <string name="budget_summary_remaining_format">Остаток: %1$s</string>
+    <string name="budget_summary_overspent_format">Перерасход: %1$s</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки бюджета</string>
+    <string name="settings_salary_description">Зарплата — месячный бюджет</string>
+    <string name="settings_salary_label">Сумма на месяц</string>
+    <string name="settings_description">Ориентир на день, по дням недели (не влияет на месячный бюджет):</string>
+    <string name="settings_weekday_label">Будний день</string>
+    <string name="settings_saturday_label">Суббота</string>
+    <string name="settings_sunday_label">Воскресенье</string>
+    <string name="settings_save">Сохранить</string>
+    <string name="settings_hint">1-го числа месячный бюджет просто становится равен зарплате — недотраты и перерасход прошлого месяца на него не влияют.</string>
+    <string name="settings_sign_out">Выйти из аккаунта</string>
+    <string name="settings_saved">Сохранено</string>
+    <string name="settings_save_error">Не удалось сохранить</string>
+
+    <!-- Статистика -->
+    <string name="statistics_previous_month_cd">Предыдущий месяц</string>
+    <string name="statistics_next_month_cd">Следующий месяц</string>
+    <string name="statistics_month_total_title">Месяц целиком</string>
+    <string name="statistics_by_day_title">По дням</string>
+    <string name="statistics_close">Закрыть</string>
+    <string name="statistics_no_expenses_that_day">В этот день трат не было</string>
+    <string name="statistics_day_row_format">%1$s %2$d</string>
+    <string name="statistics_day_row_amounts_format">%1$s / %2$s</string>
+    <string name="expense_note_suffix_format">"  ·  %1$s"</string>
+    <string name="status_dot_symbol" translatable="false">●</string>
 </resources>
